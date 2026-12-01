@@ -1,6 +1,6 @@
 {
   "name": "bme280-sensor",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "description": "A Node.js I2C module for the BME280 Humidity, Barometric Pressure, and Temperature Sensor. Also includes support for the BMP280 Barometric Pressure and Temperature Sensor.",
   "main": "BME280.js",
   "scripts": {
@@ -8,7 +8,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/skylarstein/bme280-sensor.git"
+    "url": "git+https://github.com/skypointzero/bme280-sensor.git"
   },
   "keywords": [
     "BME280",
@@ -26,9 +26,9 @@
   "author": "Skylar Stein",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/skylarstein/bme280-sensor/issues"
+    "url": "https://github.com/skypointzero/bme280-sensor/issues"
   },
-  "homepage": "https://github.com/skylarstein/bme280-sensor#readme",
+  "homepage": "https://github.com/skypointzero/bme280-sensor#readme",
   "dependencies": {
     "i2c-bus": "^5.1.0"
   },
